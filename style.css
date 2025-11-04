@@ -1,0 +1,49 @@
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    height: 100svh;
+}
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    justify-content: center;
+    align-items: center;
+}
+
+button {
+    height: 50px;
+    width: 100px;
+    font-size: 18px;
+}
+
+p {
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.main-wrapper {
+    position: relative;
+    height: 150px;
+    width: 300px;
+}
+
+#special-text {
+    position: absolute;
+    bottom: 10px;
+    left: 75px;
+    display: none;
+    color: lime;
+    transition: opacity 1.5s ease;
+}
+
+
